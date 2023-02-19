@@ -6,7 +6,7 @@
 
 - After a while, you should receive a letter in your email with a confirmation.
 
-  <img width="720" alt="Screenshot 2023-02-19 at 18 33 24" src="https://user-images.githubusercontent.com/22632866/219961625-cd39f6a5-d75c-446f-b2c0-93767238a5ec.png">
+  <img width="720" alt="Screenshot 2023-02-19 at 18 35 10" src="https://user-images.githubusercontent.com/22632866/219961911-f82a65a4-98b6-435f-8e0f-d2d5fa8051bc.png">
 
   <img width="720" alt="Screenshot 2023-02-19 at 18 34 38" src="https://user-images.githubusercontent.com/22632866/219961698-40d1b924-ef31-4d1b-a103-dc0d3e49dd15.png">
 
