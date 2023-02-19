@@ -11,3 +11,5 @@
   <img width="720" alt="Screenshot 2023-02-19 at 18 34 38" src="https://user-images.githubusercontent.com/22632866/219961698-40d1b924-ef31-4d1b-a103-dc0d3e49dd15.png">
 
   <img width="720" alt="Screenshot 2023-02-19 at 18 35 29" src="https://user-images.githubusercontent.com/22632866/219961714-ba94a9bc-81fc-4ffb-b71d-0bceeb925d47.png">
+
+- [Create a PR with the updated Docusaurus configs](https://github.com/marian13/convenient_service_docs/pull/2).
